@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "source_file": "test_defanged.txt",
+    "file_metadata": {
+      "file_name": "test_defanged.txt",
+      "file_size": 765,
+      "file_type": "Text",
+      "extension": ".txt",
+      "line_count": 31,
+      "char_count": 729,
+      "word_count": 72
+    },
+    "extraction_date": "2025-12-01T19:38:40.860710",
+    "total_iocs": 33
+  },
+  "iocs": {
+    "hashes": {
+      "md5": [
+        "098f6bcd4621d373cade4e832627b4f6"
+      ],
+      "sha256": [
+        "a1b2c3d4e5f6789012345678901234567890123456789012345678901234abcd"
+      ]
+    },
+    "network": {
+      "ipv4": [
+        "45.142.212.61"
+      ],
+      "domain": [
+        "another-bad.site",
+        "evil.net",
+        "bad-site.com",
+        "malicious.com",
+        "malware.site",
+        "test.domain.com",
+        "evil-server.net"
+      ],
+      "url": [
+        "http://malicious.com/payload",
+        "http://192.168.1.100",
+        "http://bad-site.com/attack",
+        "https://evil-server.net/backdoor",
+        "http://test.domain.com/path",
+        "http://another-bad.site/exploit",
+        "https://malware.site/trojan.exe",
+        "http://evil.net",
+        "http://10.0.0.5",
+        "http://192.168.1.50:8080/c2",
+        "http://45.142.212.61"
+      ]
+    },
+    "email": [
+      "-hacker@badsite.com",
+      "admin@example.com",
+      "-attacker@malicious.com",
+      "-bad-actor@evil.net"
+    ],
+    "file_indicators": {
+      "unix_path": [
+        "/c2",
+        "/payload",
+        "/path",
+        "/exploit",
+        "/attack",
+        "/malware",
+        "/trojan.exe",
+        "/backdoor"
+      ]
+    }
+  },
+  "virustotal_ready": {
+    "hashes": [
+      "098f6bcd4621d373cade4e832627b4f6",
+      "a1b2c3d4e5f6789012345678901234567890123456789012345678901234abcd"
+    ],
+    "ips": [
+      "45.142.212.61"
+    ],
+    "domains": [
+      "another-bad.site",
+      "evil.net",
+      "bad-site.com",
+      "malicious.com",
+      "malware.site",
+      "test.domain.com",
+      "evil-server.net"
+    ],
+    "urls": [
+      "http://malicious.com/payload",
+      "http://192.168.1.100",
+      "http://bad-site.com/attack",
+      "https://evil-server.net/backdoor",
+      "http://test.domain.com/path",
+      "http://another-bad.site/exploit",
+      "https://malware.site/trojan.exe",
+      "http://evil.net",
+      "http://10.0.0.5",
+      "http://192.168.1.50:8080/c2",
+      "http://45.142.212.61"
+    ]
+  },
+  "summary": {
+    "overview": {
+      "source_file": "test_defanged.txt",
+      "file_type": "Text",
+      "extraction_date": "2025-12-01T19:38:40.860710",
+      "total_iocs_found": 33
+    },
+    "statistics": {
+      "ipv4": 1,
+      "url": 11,
+      "email": 4,
+      "md5": 1,
+      "sha256": 1,
+      "unix_path": 8,
+      "domain": 7
+    },
+    "top_findings": {
+      "file_hashes": [
+        "a1b2c3d4e5f6789012345678901234567890123456789012345678901234abcd"
+      ],
+      "ip_addresses": [
+        "45.142.212.61"
+      ],
+      "domains": [
+        "another-bad.site",
+        "evil.net",
+        "bad-site.com",
+        "malicious.com",
+        "malware.site"
+      ]
+    }
+  }
+}

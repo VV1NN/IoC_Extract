@@ -1,0 +1,89 @@
+# 測試用的範例文本文件
+# 這個文件包含各種 IoC 用於測試
+
+威脅報告 - APT28 活動分析
+=========================
+
+日期: 2025-12-01
+來源: 安全研究團隊
+
+## 執行摘要
+
+我們發現了與 APT28 相關的惡意活動，包含多個惡意文件和 C2 基礎設施。
+
+## 網路指標
+
+C2 伺服器:
+- 192.168.1.100 (測試 - 應被過濾)
+- 45.142.212.61
+- 185.220.101.47
+- 2001:0db8:85a3:0000:0000:8a2e:0370:7334
+
+惡意域名:
+- malicious-domain.com
+- evil-c2-server.net
+- phishing-site.org
+- example.com (測試 - 應被過濾)
+
+惡意 URL:
+- http://malicious-domain.com/payload.exe
+- https://evil-c2-server.net/backdoor.php
+- hxxp://defanged-url[.]com/malware
+
+## 文件指標
+
+MD5 哈希:
+- 5d41402abc4b2a76b9719d911017c592
+- 7c6a180b36896a0a8c02787eeafb0e4c
+
+SHA1 哈希:
+- 356a192b7913b04c54574d18c28d46e6395428ab
+- da39a3ee5e6b4b0d3255bfef95601890afd80709
+
+SHA256 哈希:
+- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+- 2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae
+
+## 聯絡資訊
+
+攻擊者 Email:
+- attacker@malicious-domain.com
+- c2-admin@evil-server.net
+
+## 漏洞利用
+
+使用的漏洞:
+- CVE-2024-1234
+- CVE-2023-5678
+
+## 文件路徑
+
+惡意軟體位置:
+Windows:
+- C:\Windows\Temp\malware.exe
+- C:\Users\Public\Documents\backdoor.dll
+
+Linux:
+- /tmp/malicious_script.sh
+- /var/tmp/.hidden_backdoor
+
+## Registry 鍵
+
+持久化機制:
+- HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run\MalwareStartup
+- HKLM\System\CurrentControlSet\Services\EvilService
+
+## Mutex
+
+- Global\APT28_Mutex_2024
+- Local\MalwareInstance_v2
+
+## 其他指標
+
+Bitcoin 錢包 (勒索軟體):
+- 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+- bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh
+
+## 結論
+
+建議立即封鎖以上所有 IoC，並進行全面的安全掃描。

@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "source_file": "sample_threat_report.txt",
+    "file_metadata": {
+      "file_name": "sample_threat_report.txt",
+      "file_size": 1836,
+      "file_type": "Text",
+      "extension": ".txt",
+      "line_count": 89,
+      "char_count": 1490,
+      "word_count": 132
+    },
+    "extraction_date": "2025-12-01T19:40:46.314673",
+    "total_iocs": 32
+  },
+  "iocs": {
+    "hashes": {
+      "md5": [
+        "5d41402abc4b2a76b9719d911017c592",
+        "7c6a180b36896a0a8c02787eeafb0e4c"
+      ],
+      "sha1": [
+        "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "356a192b7913b04c54574d18c28d46e6395428ab"
+      ],
+      "sha256": [
+        "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ]
+    },
+    "network": {
+      "ipv4": [
+        "185.220.101.47",
+        "45.142.212.61"
+      ],
+      "ipv6": [
+        "2001:0db8:85a3:0000:0000:8a2e:0370:7334"
+      ],
+      "domain": [
+        "evil-c2-server.net",
+        "defanged-url.com",
+        "malicious-domain.com"
+      ],
+      "url": [
+        "http://defanged-url.com/malware",
+        "http://malicious-domain.com/payload.exe",
+        "https://evil-c2-server.net/backdoor.php"
+      ]
+    },
+    "email": [
+      "-attacker@malicious-domain.com",
+      "-c2-admin@evil-server.net"
+    ],
+    "vulnerabilities": [
+      "CVE-2023-5678",
+      "CVE-2024-1234"
+    ],
+    "file_indicators": {
+      "windows_path": [
+        "C:\\Windows\\Temp\\malware.exe",
+        "C:\\Users\\Public\\Documents\\backdoor.dll"
+      ],
+      "unix_path": [
+        "/backdoor.php",
+        "/malware",
+        "/malicious_script.sh",
+        "/payload.exe",
+        "/tmp/.hidden_backdoor"
+      ],
+      "registry": [
+        "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\MalwareStartup",
+        "HKLM\\System\\CurrentControlSet\\Services\\EvilService"
+      ],
+      "mutex": [
+        "Global\\APT28_Mutex_2024",
+        "Local\\MalwareInstance_v2"
+      ]
+    },
+    "other": {
+      "bitcoin": [
+        "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+        "bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh"
+      ]
+    }
+  },
+  "virustotal_ready": {
+    "hashes": [
+      "5d41402abc4b2a76b9719d911017c592",
+      "7c6a180b36896a0a8c02787eeafb0e4c",
+      "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "356a192b7913b04c54574d18c28d46e6395428ab",
+      "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "ips": [
+      "185.220.101.47",
+      "45.142.212.61",
+      "2001:0db8:85a3:0000:0000:8a2e:0370:7334"
+    ],
+    "domains": [
+      "evil-c2-server.net",
+      "defanged-url.com",
+      "malicious-domain.com"
+    ],
+    "urls": [
+      "http://defanged-url.com/malware",
+      "http://malicious-domain.com/payload.exe",
+      "https://evil-c2-server.net/backdoor.php"
+    ]
+  },
+  "summary": {
+    "overview": {
+      "source_file": "sample_threat_report.txt",
+      "file_type": "Text",
+      "extraction_date": "2025-12-01T19:40:46.314673",
+      "total_iocs_found": 32
+    },
+    "statistics": {
+      "ipv4": 2,
+      "ipv6": 1,
+      "url": 3,
+      "email": 2,
+      "md5": 2,
+      "sha1": 2,
+      "sha256": 2,
+      "windows_path": 2,
+      "unix_path": 5,
+      "registry": 2,
+      "bitcoin": 2,
+      "mutex": 2,
+      "cve": 2,
+      "domain": 3
+    },
+    "top_findings": {
+      "file_hashes": [
+        "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ],
+      "ip_addresses": [
+        "185.220.101.47",
+        "45.142.212.61"
+      ],
+      "domains": [
+        "evil-c2-server.net",
+        "defanged-url.com",
+        "malicious-domain.com"
+      ],
+      "vulnerabilities": [
+        "CVE-2023-5678",
+        "CVE-2024-1234"
+      ]
+    }
+  }
+}

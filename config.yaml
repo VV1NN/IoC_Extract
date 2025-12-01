@@ -1,0 +1,70 @@
+# IoC Extractor 配置文件
+
+# 過濾設定
+filtering:
+  # 是否過濾私有 IP 地址
+  filter_private_ips: true
+  
+  # 是否過濾常見誤報
+  filter_common_false_positives: true
+  
+  # 自定義白名單（這些不會被過濾）
+  whitelist:
+    - "192.168.1.100"
+    # - "trusted-domain.com"
+  
+  # 自定義黑名單（這些會被強制過濾）
+  blacklist:
+    - "example.com"
+    - "test.com"
+
+# 驗證設定
+validation:
+  # 是否驗證 IoC 的有效性
+  validate_iocs: true
+
+# 輸出設定
+output:
+  # 默認輸出目錄
+  default_directory: "./output"
+  
+  # JSON 輸出格式（pretty 或 compact）
+  json_format: "pretty"
+  
+  # 是否在控制台打印摘要
+  print_summary: true
+  
+  # 是否生成 VirusTotal 格式
+  include_virustotal_format: true
+
+# 提取設定
+extraction:
+  # 要提取的 IoC 類型（設為 false 則不提取該類型）
+  types:
+    ipv4: true
+    ipv6: true
+    domain: true
+    url: true
+    md5: true
+    sha1: true
+    sha256: true
+    email: true
+    cve: true
+    windows_path: true
+    unix_path: true
+    registry: true
+    bitcoin: true
+    mutex: true
+
+# 解析器設定
+parsers:
+  pdf:
+    # PDF 解析引擎（pdfplumber 或 pypdf2）
+    engine: "pdfplumber"
+  
+  html:
+    # HTTP 請求超時（秒）
+    timeout: 30
+    
+    # User-Agent
+    user_agent: "Mozilla/5.0 (IoC Extractor Bot)"

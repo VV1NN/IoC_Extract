@@ -1,0 +1,16 @@
+# IoC Extractor 依賴套件
+# 核心 IoC 提取引擎
+iocextract>=1.16.0        # 專業級 IoC 提取與 defang 處理
+
+# 文件解析
+pdfplumber>=0.10.0        # PDF 解析
+beautifulsoup4>=4.12.0    # HTML 解析
+requests>=2.31.0          # HTTP 請求
+
+# 數據處理
+python-dateutil>=2.8.2    # 日期處理
+
+# 可選：增強功能
+# PyPDF2>=3.0.0           # 替代 PDF 解析器
+# python-docx>=1.0.0      # Word 文檔支援
+# lxml>=4.9.0             # 更快的 XML/HTML 解析
